@@ -1,5 +1,9 @@
 <Solution>
-  <Folder Name="/Lesson1/">
-    <Project Path="OOPCourse/OOPCourse.csproj" />
+  <Folder Name="/OOPCourse/" />
+  <Folder Name="/OOPCourse/Lesson1/">
+    <Project Path="OOPCourse/OOPCourse.csproj" Id="dee714f3-f918-491b-acfd-83e4fa956213" />
+  </Folder>
+  <Folder Name="/OOPCourse/Lesson2/">
+    <Project Path="Lesson2/Lesson2_Struct/Lesson2_Struct.csproj" Id="5df371d1-00d0-4cf2-9ba9-b8b31e607ec8" />
   </Folder>
 </Solution>
